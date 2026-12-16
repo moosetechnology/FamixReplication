@@ -1,3 +1,6 @@
+"
+I am the root of the entities of the replication test model. My subclasses are the test classes, methods, files and source anchors.
+"
 Class {
 	#name : 'FamixRepTestEntity',
 	#superclass : 'MooseEntity',

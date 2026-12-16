@@ -1,3 +1,12 @@
+"
+I am the base class of the tests of the source cleaners. My subclasses test the cleaner of each language, and I create that cleaner in setUp.
+
+## Variables
+
+### Instance variables
+
+- **cleaner** (`Object`): the cleaner under test, created in setUp from the class that `actualClass` answers.
+"
 Class {
 	#name : 'FamixRepSourceCleanerTest',
 	#superclass : 'TestCase',
