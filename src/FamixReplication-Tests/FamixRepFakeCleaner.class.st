@@ -15,6 +15,11 @@ FamixRepFakeCleaner class >> availableForUser [
 	^ false
 ]
 
+{ #category : 'accessing' }
+FamixRepFakeCleaner class >> description [
+	^ 'For tests only'
+]
+
 { #category : 'displaying' }
 FamixRepFakeCleaner class >> displayStringOn: aStream [
 

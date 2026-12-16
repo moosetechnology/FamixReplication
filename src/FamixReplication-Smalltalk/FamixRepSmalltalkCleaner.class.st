@@ -7,8 +7,9 @@ I am a cleaner to clean smalltalk method code for replication detection
 Class {
 	#name : 'FamixRepSmalltalkCleaner',
 	#superclass : 'FamixRepPairedCommentsCleaner',
-	#category : 'FamixReplication-Smalltalk',
-	#package : 'FamixReplication-Smalltalk'
+	#category : 'FamixReplication-Smalltalk-Core',
+	#package : 'FamixReplication-Smalltalk',
+	#tag : 'Core'
 }
 
 { #category : 'displaying' }

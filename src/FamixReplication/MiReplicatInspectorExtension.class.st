@@ -1,3 +1,13 @@
+"
+I am the presenter that the inspector shows for a replica. I display the source of the replica with its line numbers, and I list the fragment, the entity and the lines of the replica in a table.
+
+## Variables
+
+### Instance variables
+
+- **sourceText** (`SpCodePresenter`): the code presenter that shows the source of the replica.
+- **replica** (`Object`): the replica that the presenter shows, set by `setModelBeforeInitialization:`.
+"
 Class {
 	#name : 'MiReplicatInspectorExtension',
 	#superclass : 'SpPresenter',

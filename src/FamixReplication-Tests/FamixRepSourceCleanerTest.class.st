@@ -1,3 +1,12 @@
+"
+I am the base class of the tests of the source cleaners. My subclasses test the cleaner of each language, and I create that cleaner in setUp.
+
+## Variables
+
+### Instance variables
+
+- **cleaner** (`Object`): the cleaner under test, created in setUp from the class that `actualClass` answers.
+"
 Class {
 	#name : 'FamixRepSourceCleanerTest',
 	#superclass : 'TestCase',
@@ -37,6 +46,18 @@ FamixRepSourceCleanerTest >> testCleanLine [
 
 { #category : 'tests' }
 FamixRepSourceCleanerTest >> testCleanMultilineComments [
+	self subclassResponsibility
+]
+
+{ #category : 'tests' }
+FamixRepSourceCleanerTest >> testCleanMultilineCommentsNone [
+	"Subclasses check that a line without multiline comments is left unchanged."
+	self subclassResponsibility
+]
+
+{ #category : 'tests' }
+FamixRepSourceCleanerTest >> testCleanMultilineCommentsOneLine [
+	"Subclasses check that a multiline comment on one line is removed."
 	self subclassResponsibility
 ]
 
