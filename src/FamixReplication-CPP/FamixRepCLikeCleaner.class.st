@@ -5,8 +5,9 @@ I am a clearner for C-like languages, i.e. having comments `/* ... */` and `// .
 Class {
 	#name : 'FamixRepCLikeCleaner',
 	#superclass : 'FamixRepPairedCommentsCleaner',
-	#category : 'FamixReplication-CPP',
-	#package : 'FamixReplication-CPP'
+	#category : 'FamixReplication-CPP-Core',
+	#package : 'FamixReplication-CPP',
+	#tag : 'Core'
 }
 
 { #category : 'displaying' }
