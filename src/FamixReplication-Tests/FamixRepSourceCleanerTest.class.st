@@ -50,6 +50,18 @@ FamixRepSourceCleanerTest >> testCleanMultilineComments [
 ]
 
 { #category : 'tests' }
+FamixRepSourceCleanerTest >> testCleanMultilineCommentsNone [
+	"Subclasses check that a line without multiline comments is left unchanged."
+	self subclassResponsibility
+]
+
+{ #category : 'tests' }
+FamixRepSourceCleanerTest >> testCleanMultilineCommentsOneLine [
+	"Subclasses check that a multiline comment on one line is removed."
+	self subclassResponsibility
+]
+
+{ #category : 'tests' }
 FamixRepSourceCleanerTest >> testIsComment [
 	self subclassResponsibility
 ]
