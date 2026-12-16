@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfFamixReplication }
+Package { #name : 'BaselineOfFamixReplication' }

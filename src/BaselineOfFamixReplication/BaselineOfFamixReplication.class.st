@@ -2,12 +2,13 @@
 I am a baseline to define the structure and dependencies of the FamixReplication project.
 "
 Class {
-	#name : #BaselineOfFamixReplication,
-	#superclass : #BaselineOf,
-	#category : #BaselineOfFamixReplication
+	#name : 'BaselineOfFamixReplication',
+	#superclass : 'BaselineOf',
+	#category : 'BaselineOfFamixReplication',
+	#package : 'BaselineOfFamixReplication'
 }
 
-{ #category : #baseline }
+{ #category : 'baseline' }
 BaselineOfFamixReplication >> baseline: spec [
 
 	<baseline>
@@ -45,42 +46,35 @@ BaselineOfFamixReplication >> baseline: spec [
 			group: 'Tests' with: #( 'FamixReplication-Tests' ) ]
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 BaselineOfFamixReplication >> customProjectAttributes [
 
 	'BaselineOfFamix' asPackageIfAbsent: [ ^ #( #NeedsFamix ) ].
 	^ #( )
 ]
 
-{ #category : #dependencies }
+{ #category : 'dependencies' }
 BaselineOfFamixReplication >> famix: spec [
 
-	| version |
-	version := 'development'.
-	spec for: #( #'pharo10.x' #'pharo9.x' ) do: [ version := 'v1.x.x' ].
-	
 	spec
 		baseline: 'Famix' with: [
-			spec
-				loads: 'BasicTraits';
-				repository:
-					('github://moosetechnology/Famix:{1}/src' format: { version }) ];
-		project: 'FamixSmalltalk'
-		copyFrom: 'Famix'
-		with: [ spec loads: 'EntitiesSmalltalk' ]
+				spec
+					loads: 'BasicTraits';
+					repository: 'github://moosetechnology/Famix:v1.x.x/src' ];
+		project: 'FamixSmalltalk' copyFrom: 'Famix' with: [ spec loads: 'EntitiesSmalltalk' ]
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 BaselineOfFamixReplication >> projectClass [
 	^ MetacelloCypressBaselineProject
 ]
 
-{ #category : #dependencies }
+{ #category : 'dependencies' }
 BaselineOfFamixReplication >> stonCustomizer: spec [
 	spec baseline: 'STONCustomizer' with: [ spec repository: 'github://jecisc/STONCustomizer:v1.x.x/src' ]
 ]
 
-{ #category : #dependencies }
+{ #category : 'dependencies' }
 BaselineOfFamixReplication >> tinyLogger: spec [
 	spec
 		baseline: 'TinyLogger'
